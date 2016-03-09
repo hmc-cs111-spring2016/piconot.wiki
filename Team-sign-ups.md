@@ -7,4 +7,4 @@
 | **Team 3**  | Hannah Y.   | Andrew F.   | Team 1      |
 | **Team 4**  | Emma M.     | Josh K.     | Team 2      |
 | **Team 5**  | Amit M.     | Josh P.     | Team 3      |
-| **Team 6**  |             |             | Team 4      |
+| **Team 6**  | Josh L.     |             | Team 4      |
